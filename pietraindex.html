@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho: Sustentabilidade em Ação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-flex">
+            <div class="logo">
+                <h1>Agrinho <span>Ação</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#sobre">O Projeto</a></li>
+                    <li><a href="#calculadora">Calculadora Eco</a></li>
+                    <li><a href="#missoes">Missões Verdes</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="sobre" class="card">
+            <h2>Sustentabilidade no Campo e na Cidade</h2>
+            <p>O Programa Agrinho convida você a transformar teoria em prática. Pequenas ações no manejo da terra, economia de água e descarte correto de resíduos geram um impacto global gigante. Explore as ferramentas abaixo para ver a sustentabilidade em ação!</p>
+        </section>
+
+        <section id="calculadora" class="card">
+            <h2>Calculadora de Impacto Agro-Ecológico</h2>
+            <p>Descubra quantos quilos de CO₂ você deixa de emitir ao adotar práticas sustentáveis.</p>
+            
+            <form id="calc-form">
+                <div class="form-group">
+                    <label for="pratica">Escolha uma prática sustentável:</label>
+                    <select id="pratica" required>
+                        <option value="15">Plantio Direto (por hectare/ano) - Alta retenção de carbono</option>
+                        <option value="8">Uso de Painéis Solares na Fazenda (por mês)</option>
+                        <option value="5">Reflorestamento de APP (por muda plantada)</option>
+                        <option value="12">Compostagem de Resíduos Orgânicos (por tonelada)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="quantidade">Quantidade / Escala da ação:</label>
+                    <input type="number" id="quantidade" min="1" value="1" required>
+                </div>
+                <button type="submit" class="btn">Calcular Impacto</button>
+            </form>
+
+            <div id="resultado" class="result-box hidden">
+                <h3>Resultado do seu Impacto:</h3>
+                <p>Parabéns! Com essa ação, você evitou a emissão de <strong id="co2-valor">0</strong> kg de CO₂ na atmosfera!</p>
+            </div>
+        </section>
+
+        <section id="missoes" class="card">
+            <h2>Diário de Missões do Agrinho</h2>
+            <p>Registre suas ações diárias de sustentabilidade e ajude o boneco Agrinho a proteger o meio ambiente.</p>
+            
+            <div class="input-group">
+                <input type="text" id="nova-missao" placeholder="Ex: Fiz a coleta seletiva hoje...">
+                <button id="btn-missao" class="btn">Registrar Missão</button>
+            </div>
+
+            <ul id="lista-missoes">
+                </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Projeto Agrinho & Sustentabilidade - Desenvolvido para o VS Code</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
